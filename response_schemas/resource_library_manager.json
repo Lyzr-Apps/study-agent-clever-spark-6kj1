@@ -1,0 +1,70 @@
+{
+  "agent_name": "Resource Library Manager",
+  "agent_id": "699c0686445882528cc4bfc3",
+  "agent_type": "json",
+  "accessor": "json",
+  "has_module_outputs": false,
+  "schema": {
+    "type": "json_schema",
+    "json_schema": {
+      "name": "AgentResponse",
+      "strict": true,
+      "schema": {
+        "type": "object",
+        "properties": {
+          "action_type": { "type": "string" },
+          "summary": { "type": "string" },
+          "categorization_result": {
+            "type": "object",
+            "properties": {
+              "title": { "type": "string" },
+              "source_type": { "type": "string" },
+              "topics": { "type": "array", "items": { "type": "string" } },
+              "priority": { "type": "string" },
+              "summary": { "type": "string" },
+              "relevant_goals": { "type": "array", "items": { "type": "string" } },
+              "estimated_reading_time": { "type": "string" }
+            },
+            "required": ["title", "source_type", "topics", "priority", "summary", "relevant_goals", "estimated_reading_time"],
+            "additionalProperties": false
+          },
+          "search_results": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "title": { "type": "string" },
+                "source_type": { "type": "string" },
+                "topics": { "type": "array", "items": { "type": "string" } },
+                "priority": { "type": "string" },
+                "summary": { "type": "string" },
+                "relevance_score": { "type": "number" }
+              },
+              "required": ["title", "source_type", "topics", "priority", "summary", "relevance_score"],
+              "additionalProperties": false
+            }
+          },
+          "recommendations": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "resource_title": { "type": "string" },
+                "reason": { "type": "string" },
+                "priority": { "type": "string" },
+                "goal_alignment": { "type": "string" },
+                "suggested_order": { "type": "number" }
+              },
+              "required": ["resource_title", "reason", "priority", "goal_alignment", "suggested_order"],
+              "additionalProperties": false
+            }
+          },
+          "study_plan_summary": { "type": "string" },
+          "weekly_target": { "type": "string" }
+        },
+        "required": ["action_type", "summary", "categorization_result", "search_results", "recommendations", "study_plan_summary", "weekly_target"],
+        "additionalProperties": false
+      }
+    }
+  }
+}

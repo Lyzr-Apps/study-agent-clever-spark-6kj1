@@ -1,0 +1,24 @@
+{
+  "agents": {
+    "resource_library_manager": {
+      "agent_id": "699c0686445882528cc4bfc3",
+      "type": "manager"
+    },
+    "categorization_agent": {
+      "agent_id": "699c0657bc0735653d1d58bc",
+      "type": "sub-agent"
+    },
+    "search_agent": {
+      "agent_id": "699c0670ad6e42c7c49b838a",
+      "type": "sub-agent"
+    },
+    "recommendation_agent": {
+      "agent_id": "699c06706bdf5aca17a5fc5e",
+      "type": "sub-agent"
+    }
+  },
+  "knowledge_base": {
+    "rag_id": "699c0646e9e49857cb77c531",
+    "rag_name": "studyflowresourcelibraryn2ng"
+  }
+}

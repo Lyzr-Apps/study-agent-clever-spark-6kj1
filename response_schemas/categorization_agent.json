@@ -1,0 +1,28 @@
+{
+  "agent_name": "Categorization Agent",
+  "agent_id": "699c0657bc0735653d1d58bc",
+  "agent_type": "json",
+  "accessor": "json",
+  "has_module_outputs": false,
+  "schema": {
+    "type": "json_schema",
+    "json_schema": {
+      "name": "AgentResponse",
+      "strict": true,
+      "schema": {
+        "type": "object",
+        "properties": {
+          "title": { "type": "string" },
+          "source_type": { "type": "string" },
+          "topics": { "type": "array", "items": { "type": "string" } },
+          "priority": { "type": "string" },
+          "summary": { "type": "string" },
+          "relevant_goals": { "type": "array", "items": { "type": "string" } },
+          "estimated_reading_time": { "type": "string" }
+        },
+        "required": ["title", "source_type", "topics", "priority", "summary", "relevant_goals", "estimated_reading_time"],
+        "additionalProperties": false
+      }
+    }
+  }
+}

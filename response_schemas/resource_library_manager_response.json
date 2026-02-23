@@ -1,0 +1,88 @@
+{
+  "agent_name": "Resource Library Manager",
+  "agent_id": "699c0686445882528cc4bfc3",
+  "description": "Coordinates categorization, search, and recommendation sub-agents; aggregates results into a unified organized resource view with recommendations",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "action_type": "string",
+    "summary": "string",
+    "categorization_result": {
+      "title": "string",
+      "source_type": "string",
+      "topics": [
+        "string"
+      ],
+      "priority": "string",
+      "summary": "string",
+      "relevant_goals": [
+        "string"
+      ],
+      "estimated_reading_time": "string"
+    },
+    "search_results": [
+      {
+        "title": "string",
+        "source_type": "string",
+        "topics": [
+          "string"
+        ],
+        "priority": "string",
+        "summary": "string",
+        "relevance_score": "number"
+      }
+    ],
+    "recommendations": [
+      {
+        "resource_title": "string",
+        "reason": "string",
+        "priority": "string",
+        "goal_alignment": "string",
+        "suggested_order": "number"
+      }
+    ],
+    "study_plan_summary": "string",
+    "weekly_target": "string"
+  },
+  "example_response": {
+    "action_type": "sample string",
+    "summary": "sample string",
+    "categorization_result": {
+      "title": "sample string",
+      "source_type": "sample string",
+      "topics": [
+        "sample string"
+      ],
+      "priority": "sample string",
+      "summary": "sample string",
+      "relevant_goals": [
+        "sample string"
+      ],
+      "estimated_reading_time": "sample string"
+    },
+    "search_results": [
+      {
+        "title": "sample string",
+        "source_type": "sample string",
+        "topics": [
+          "sample string"
+        ],
+        "priority": "sample string",
+        "summary": "sample string",
+        "relevance_score": 0
+      }
+    ],
+    "recommendations": [
+      {
+        "resource_title": "sample string",
+        "reason": "sample string",
+        "priority": "sample string",
+        "goal_alignment": "sample string",
+        "suggested_order": 0
+      }
+    ],
+    "study_plan_summary": "sample string",
+    "weekly_target": "sample string"
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "agent_name": "Search Agent",
+  "agent_id": "699c0670ad6e42c7c49b838a",
+  "agent_type": "json",
+  "accessor": "json",
+  "has_module_outputs": false,
+  "schema": {
+    "type": "json_schema",
+    "json_schema": {
+      "name": "AgentResponse",
+      "strict": true,
+      "schema": {
+        "type": "object",
+        "properties": {
+          "query": { "type": "string" },
+          "results": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "title": { "type": "string" },
+                "source_type": { "type": "string" },
+                "topics": { "type": "array", "items": { "type": "string" } },
+                "priority": { "type": "string" },
+                "summary": { "type": "string" },
+                "relevance_score": { "type": "number" }
+              },
+              "required": ["title", "source_type", "topics", "priority", "summary", "relevance_score"],
+              "additionalProperties": false
+            }
+          },
+          "total_results": { "type": "number" },
+          "suggestions": { "type": "array", "items": { "type": "string" } }
+        },
+        "required": ["query", "results", "total_results", "suggestions"],
+        "additionalProperties": false
+      }
+    }
+  }
+}

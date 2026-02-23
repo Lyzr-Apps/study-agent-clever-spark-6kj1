@@ -1,0 +1,51 @@
+{
+  "agent_name": "Recommendation Agent",
+  "agent_id": "699c06706bdf5aca17a5fc5e",
+  "agent_type": "json",
+  "accessor": "json",
+  "has_module_outputs": false,
+  "schema": {
+    "type": "json_schema",
+    "json_schema": {
+      "name": "AgentResponse",
+      "strict": true,
+      "schema": {
+        "type": "object",
+        "properties": {
+          "recommendations": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "resource_title": { "type": "string" },
+                "reason": { "type": "string" },
+                "priority": { "type": "string" },
+                "goal_alignment": { "type": "string" },
+                "suggested_order": { "type": "number" }
+              },
+              "required": ["resource_title", "reason", "priority", "goal_alignment", "suggested_order"],
+              "additionalProperties": false
+            }
+          },
+          "study_plan_summary": { "type": "string" },
+          "weekly_target": { "type": "string" },
+          "goals_analysis": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "goal": { "type": "string" },
+                "progress_assessment": { "type": "string" },
+                "next_steps": { "type": "string" }
+              },
+              "required": ["goal", "progress_assessment", "next_steps"],
+              "additionalProperties": false
+            }
+          }
+        },
+        "required": ["recommendations", "study_plan_summary", "weekly_target", "goals_analysis"],
+        "additionalProperties": false
+      }
+    }
+  }
+}
